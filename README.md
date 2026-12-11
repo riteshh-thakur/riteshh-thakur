@@ -1,13 +1,5 @@
 # 💫 About Me:
-I’m an AI Engineer focused on building production-ready intelligent systems that solve real-world problems. My work spans large language model (LLM) applications, retrieval-augmented generation (RAG), and AI agent workflows, where I design systems that are measurable, reliable, and scalable.
-<br><br>
-I have hands-on experience developing end-to-end AI pipelines—from data ingestion and retrieval optimization to prompt engineering, structured outputs, and evaluation frameworks. I actively work on improving model performance through techniques like reranking, prompt iteration, and response evaluation, with a strong focus on delivering grounded and high-quality outputs in real-world scenarios.
-<br><br>
-Beyond AI, I bring strong full-stack engineering capabilities. I’ve built and deployed systems using Node.js, React, MongoDB, and FastAPI, and I’m comfortable working across backend infrastructure, APIs, and real-time communication systems. My experience also includes working with vector databases, REST architectures, and production-grade deployment workflows.
-<br><br>
-I’m particularly interested in building AI systems that directly impact business workflows—automation, decision support, and intelligent user interfaces—rather than experimental prototypes. I value clean architecture, observability, and continuous evaluation when shipping AI systems.
-<br><br>
-Whether it’s designing LLM-powered applications, building scalable backend systems, or integrating AI into real-world products, I focus on creating systems that are practical, efficient, and built to last.
+I am an M.Tech student at IIT Mandi, working at the intersection of Robotics, Computer Vision, and Artificial Intelligence. My interests include robot perception, object detection, segmentation, underwater robotics, sensor fusion, SLAM, and autonomous navigation. I work with Python, C++, PyTorch, Gazebo, TensorFlow, ROS, OpenCV, and PyBullet. I enjoy developing intelligent perception systems, exploring deep learning architectures, and solving real-world robotics challenges. I am passionate about open-source development, research, and building practical AI-driven robotic solutions.
 
 
 ## 🌐 Socials:
